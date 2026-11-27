@@ -1,0 +1,4 @@
+[
+  {"q": "Can I use my own domain?", "a": "Yes. Add a subdomain such as help.example.com, or serve the Help Center from a folder on your main site."},
+  {"q": "Does search work out of the box?", "a": "Yes. Every page is searchable as soon as it is published."}
+]

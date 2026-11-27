@@ -1,0 +1,25 @@
+<section class="faq">
+<style>
+  .faq {
+    --faq-accent: #3e63dd;
+    --faq-ink: #1d2e62;
+    --faq-muted: #5b6478;
+    --faq-line: #e3e7f0;
+    --faq-font: "Inter", system-ui, sans-serif;
+    font-family: var(--faq-font);
+    color: var(--faq-ink);
+    max-width: 720px;
+  }
+  .faq h2 { font-size: 28px; margin: 0 0 16px; }
+  .faq-item { border-bottom: 1px solid var(--faq-line); padding: 16px 0; }
+  .faq-item summary { cursor: pointer; font-weight: 600; list-style: none; }
+  .faq-item summary::after { content: "+"; float: right; color: var(--faq-accent); }
+  .faq-item[open] summary::after { content: "\2212"; }
+  .faq-item p { color: var(--faq-muted); margin: 8px 0 0; line-height: 1.6; }
+</style>
+  <h2>Frequently asked questions</h2>
+{{ITEMS}}
+<script type="application/ld+json">
+{{SCHEMA}}
+</script>
+</section>
